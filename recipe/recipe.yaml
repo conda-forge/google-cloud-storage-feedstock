@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: google-cloud-storage
-  version: "3.18.0"
+  version: "3.18.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/g/google-cloud-storage/google_cloud_storage-${{ version }}.tar.gz
-  sha256: 995c8becf762b7b97e689f88d847f19c2a68dac61d38d93d10837c944add01f5
+  sha256: d75c8222b753427ee46e9d57277e0fea27be2934b6e6be2ebd90600c98a43401
 
 build:
   number: 0
